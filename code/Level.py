@@ -122,7 +122,7 @@ class Level:
             self.window.blit(t3, (WIN_WIDTH-205, 18 + i*22))
 
     def run(self) -> int:
-        """Retorna o score ao sair do nível."""
+        self.sons.parar()  # ← adiciona esta
         self.sons.musica_jogo()
         clock = pygame.time.Clock()
 
