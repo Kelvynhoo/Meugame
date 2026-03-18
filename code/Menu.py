@@ -54,7 +54,7 @@ class Menu:
             s = pygame.Surface((460, 85), pygame.SRCALPHA)
             pygame.draw.rect(s, (*C_ROXO, 210), (0, 0, 460, 85), border_radius=18)
             self.window.blit(s, (WIN_WIDTH//2 - 230, 95 + pulse))
-            self._txt('PLATAFORMA AVENTURA', self.ft, C_AMARELO, WIN_WIDTH//2, 140+pulse)
+            self._txt('MEU GAME', self.ft, C_AMARELO, WIN_WIDTH//2, 140+pulse)
 
             # botão jogar
             brilho = 200 + int(55*math.sin(math.radians(t*4)))
