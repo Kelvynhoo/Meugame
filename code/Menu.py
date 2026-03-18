@@ -5,6 +5,7 @@ import pygame
 from code.Const import (WIN_WIDTH, WIN_HEIGHT, FPS,
                         C_AMARELO, C_CINZA, C_VERDE_ESCURO, C_ROXO,
                         ASSET_DIR, MENU_OPTION)
+from code.Sons import play
 
 
 class Menu:
@@ -36,8 +37,9 @@ class Menu:
                     pygame.quit(); raise SystemExit
                 if event.type == pygame.KEYDOWN:
                     if event.key == pygame.K_RETURN:
+                        play(self.sons.select)  # som de confirmação
                         self.sons.parar()
-                        return MENU_OPTION[0]   # JOGAR
+                        return MENU_OPTION[0]
                     if event.key == pygame.K_ESCAPE:
                         pygame.quit(); raise SystemExit
 

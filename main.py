@@ -1,6 +1,4 @@
 # ─── main.py ────────────────────────────────────────────
-# Ponto de entrada do jogo — igual ao MountainShooter!
-# Execute este arquivo no PyCharm (Shift+F10).
 
 from code.Game import Game
 

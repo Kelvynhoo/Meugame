@@ -35,6 +35,7 @@ class Sons:
         self.levelup  = _load('levelup.wav')
         self._menu    = os.path.join(ASSET_DIR, 'menu.wav')
         self._game    = os.path.join(ASSET_DIR, 'game.ogg')
+        self.select = _load('select.wav')
 
     def _play_music(self, path, vol=0.5):
         if os.path.exists(path):
